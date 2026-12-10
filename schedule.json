@@ -1,9 +1,9 @@
 {
-  "bijgewerkt": "2026-12-09T14:03:09Z",
+  "bijgewerkt": "2026-12-10T05:24:12Z",
   "bron": "https://boxscore.stenwessel.nl/api/fetchschedule.php?competition=hb2026",
   "speelronde": {
-    "van": "2026-12-03",
-    "tot": "2026-12-05"
+    "van": "2026-12-10",
+    "tot": "2026-12-12"
   },
   "uitslagen": [],
   "programma": []
